@@ -11,6 +11,7 @@ for f in recorder.py select_markets.py pick.py run_forever.sh health.sh ensure_r
 mkdir -p state data/exports; cp $S/state/markets.json $S/state/candidates.json state/
 today=$(date -u +%Y%m%d)
 for f in $A*.csv.gz; do b=$(basename $f); case $b in *_$today.csv.gz) ;; *) cp -n $f data/exports/$b;; esac; done
+cp ${A}schema.sql ${A}README.txt data/exports/
 for t in markets sessions ws_conns gaps gap_minutes; do cp $A$t.csv.gz data/exports/$t.csv.gz; done
 printf 'data/pmrec.sqlite*\nlogs/\n__pycache__/\n' > .gitignore
 git add -A
