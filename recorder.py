@@ -25,7 +25,8 @@ CREATE TABLE IF NOT EXISTS gap_minutes(minute_ms INTEGER PRIMARY KEY, reason TEX
 """
 now_ms = lambda: int(time.time() * 1000)
 HASH = lambda *a: hashlib.sha1("|".join(map(str, a)).encode()).hexdigest()
-RUN_ID = time.strftime("%Y%m%dT%H%M%S", time.gmtime()) + "-%d" % os.getpid()
+SHIFT = os.environ.get("PMREC_SHIFT", "box")
+RUN_ID = SHIFT + "-" + time.strftime("%Y%m%dT%H%M%S", time.gmtime()) + "-%d" % os.getpid()
 stats = dict(ws_events=0, books=0, trades_ws=0, trades_rest=0, reconnects=0, last_ws_ms=0, ws_up=False)
 stop = asyncio.Event()
 
@@ -78,7 +79,7 @@ def handle_event(con, conn_id, ev, recv):
 async def ws_loop(con, assets):
     backoff = 1
     while not stop.is_set():
-        conn_id = "c" + str(now_ms()); opened = None; last = None; reason = "?"
+        conn_id = SHIFT[-8:] + "c" + str(now_ms()); opened = None; last = None; reason = "?"
         try:
             async with websockets.connect(WS_URL, ping_interval=None, close_timeout=5, max_size=2**24) as ws:
                 await ws.send(json.dumps({"assets_ids": assets, "type": "market"}))

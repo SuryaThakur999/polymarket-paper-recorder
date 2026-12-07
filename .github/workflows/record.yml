@@ -1,0 +1,21 @@
+name: record
+# Paper-only recorder: public Polymarket market data, no keys, no wallet, no orders.
+# A new shift starts every 5 hours (4 hours at the day wrap) and records for 5h45m,
+# so at least ~45 minutes of two recorders overlap at every hand-off and no minute is left uncovered.
+on:
+  schedule:
+    - cron: '15 0,5,10,15,20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install websockets requests
+      - run: bash actions/run_shift.sh
