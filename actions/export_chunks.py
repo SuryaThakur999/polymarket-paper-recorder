@@ -19,6 +19,20 @@ md = os.path.join(wt, "meta", shift); os.makedirs(md, exist_ok=True)
 for t in ("markets", "sessions", "ws_conns", "gaps", "gap_minutes"): dump(f"select * from {t}", f"{md}/{t}.csv.gz")
 json.dump({"shift": shift, "updated_utc": now.isoformat(), "rows_since_start": st}, open(f"{md}/status.json", "w"))
 os.makedirs(os.path.dirname(stf) or ".", exist_ok=True); json.dump(st, open(stf, "w"))
+
+# STATUS.md at the data branch root, readable on phone in the GitHub app (latest shift wins)
+try:
+    L = ["# Recorder status", "", f"Shift `{shift}`, updated {now.strftime('%Y-%m-%d %H:%M:%S')} UTC. Paper only, public data, no keys, no orders.", ""]
+    tot = {t: c.execute(f"select count(*) from {t}").fetchone()[0] for t in ("raw_events", "book_snapshots", "trades", "gaps")}
+    L += [f"This shift so far: {tot['raw_events']:,} events, {tot['book_snapshots']:,} book snapshots, {tot['trades']:,} trades, {tot['gaps']} flagged gaps.", "", "| Market | Reward/day | Events | Trades | Last event (UTC) |", "|---|---|---|---|---|"]
+    for cid, q, rate in c.execute("select condition_id,question,rate_per_day from markets").fetchall():
+        e, last = c.execute("select count(*),max(recv_ms) from raw_events where market=?", (cid,)).fetchone()
+        tr = c.execute("select count(*) from trades where market=?", (cid,)).fetchone()[0]
+        lt = dt.datetime.fromtimestamp(last / 1000, dt.timezone.utc).strftime("%H:%M:%S") if last else "-"
+        L.append(f"| {q.replace('|', '/')} | ${rate:g} | {e:,} | {tr:,} | {lt} |")
+    L += ["", "Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml", "Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading."]
+    open(os.path.join(wt, "STATUS.md"), "w").write("\n".join(L) + "\n")
+except Exception as ex: print("status md failed", ex)
 sh = lambda *a: subprocess.run(a, cwd=wt, capture_output=True, text=True)
 sh("git", "add", "-A")
 if sh("git", "diff", "--cached", "--quiet").returncode != 0:
