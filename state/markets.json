@@ -1,0 +1,209 @@
+[
+ {
+  "condition_id": "0x0188f63ee33bdac3c115f5ab4e9b6c7a9f000000000000000000000000000000",
+  "question": "Will the NSA move up post-quantum deadlines by June 30, 2027?",
+  "slug": "will-the-nsa-move-up-post-quantum-deadlines-by-june-30-2027",
+  "end": "2027-07-01T03:59:00Z",
+  "days": 205,
+  "mid": 0.5,
+  "rate_per_day": 40,
+  "max_spread": 4.5,
+  "min_size": 20,
+  "liquidity": 238.4819,
+  "vol24": 606.7339400000001,
+  "tokens": [
+   "694303574441643441473934415759766774069063454689492894425045184354447261696",
+   "694303574441643441473934415759766774069063454689492894425045184354447261697"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.16772761370988742
+ },
+ {
+  "condition_id": "0x01545d408cfe1270b885208346a0897671000000000000000000000000000000",
+  "question": "Will BLS12-381 be broken by June 30, 2027?",
+  "slug": "bls12-381-broken-by-june-30-2027",
+  "end": "2027-07-01T03:59:00Z",
+  "days": 205,
+  "mid": 0.65,
+  "rate_per_day": 20,
+  "max_spread": 4.5,
+  "min_size": 20,
+  "liquidity": 223.1082,
+  "vol24": 1059.9,
+  "tokens": [
+   "601371604719728897564011093729280804860309407356316856415940219743831588864",
+   "601371604719728897564011093729280804860309407356316856415940219743831588865"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.08964260390250112
+ },
+ {
+  "condition_id": "0x01125e2cf87f89f1a1cef18b52e85306c1000000000000000000000000000000",
+  "question": "Will Curve25519 be broken by December 31, 2027?",
+  "slug": "curve25519-broken-by-december-31-2027",
+  "end": "2028-01-01T04:59:00Z",
+  "days": 389,
+  "mid": 0.64,
+  "rate_per_day": 20,
+  "max_spread": 4.5,
+  "min_size": 20,
+  "liquidity": 344.6062,
+  "vol24": 1015.6429650000001,
+  "tokens": [
+   "484766072313443744688235416169422636197369729098928545949064266741729722368",
+   "484766072313443744688235416169422636197369729098928545949064266741729722369"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.0580372610823601
+ },
+ {
+  "condition_id": "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000100",
+  "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of Finance?",
+  "slug": "will-dejan-soskic-be-the-next-serbian-minister-of-finance",
+  "end": "2027-04-01T03:59:00Z",
+  "days": 114,
+  "mid": 0.645,
+  "rate_per_day": 60,
+  "max_spread": 6.5,
+  "min_size": 20,
+  "liquidity": 1298.398,
+  "vol24": 823.826062,
+  "tokens": [
+   "925067283422725142915436723567376081556050713885015210548700459285698576640",
+   "925067283422725142915436723567376081556050713885015210548700459285698576641"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.04621079206837965
+ },
+ {
+  "condition_id": "0x1f3a8aaa4cbdedcb240b644a82e0a5ebed4ebe08d8844d97e03e34a34c33e495",
+  "question": "Will Karmine Corp win the LEC 2027 season?",
+  "slug": "will-karmine-corp-win-the-lec-2027-season",
+  "end": "2028-01-01T04:59:00Z",
+  "days": 389,
+  "mid": 0.465,
+  "rate_per_day": 38,
+  "max_spread": 4.5,
+  "min_size": 20,
+  "liquidity": 994.3358,
+  "vol24": 722.460307,
+  "tokens": [
+   "51889304387076767649775908826946304884555974382249753150698207488270020267576",
+   "87228449011412188568286829271175096333327034550527517687897465677624191380357"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.038216465705046526
+ },
+ {
+  "condition_id": "0x01fa10ab7db79fce47a1d4538b9bda3309000000000000000000000000000000",
+  "question": "Anthropic announces its own chip before 2028?",
+  "slug": "anthropic-announces-its-own-chip-before-2028",
+  "end": "2028-01-01T04:59:00Z",
+  "days": 389,
+  "mid": 0.495,
+  "rate_per_day": 100,
+  "max_spread": 6.5,
+  "min_size": 20,
+  "liquidity": 3548.5447,
+  "vol24": 2705.963606,
+  "tokens": [
+   "894139666109866292604655673829820115934312392823817402874013006124191580160",
+   "894139666109866292604655673829820115934312392823817402874013006124191580161"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.028180566529146443
+ },
+ {
+  "condition_id": "0x02ceb49e1490209a10891326c38e95aafb008000000000000000000000000200",
+  "question": "Will the Bank of England make no change to the Bank Rate at the April meeting?",
+  "slug": "will-the-bank-of-england-make-no-change-to-the-bank-rate-at-the-april-2027-meeting",
+  "end": "2027-04-29T23:59:00Z",
+  "days": 143,
+  "mid": 0.41,
+  "rate_per_day": 31,
+  "max_spread": 4.5,
+  "min_size": 50,
+  "liquidity": 859.7772,
+  "vol24": 564.659426,
+  "tokens": [
+   "1269842768690412046454872124618394387007840735453490096377221392509819683328",
+   "1269842768690412046454872124618394387007840735453490096377221392509819683329"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.03605585260925737
+ },
+ {
+  "condition_id": "0x02da7a29f23d9698cae982f0e2ca60f7fb008000000000000000000000000000",
+  "question": "Will Partido Popular (PP) win the La Rioja regional election?",
+  "slug": "will-partido-popular-pp-win-the-la-rioja-regional-election",
+  "end": "2027-05-24T03:59:00Z",
+  "days": 167,
+  "mid": 0.69,
+  "rate_per_day": 52,
+  "max_spread": 6.5,
+  "min_size": 20,
+  "liquidity": 1827.8888,
+  "vol24": 640.931178,
+  "tokens": [
+   "1290641501211252890645587542683020998779170645211472080725866360762896744448",
+   "1290641501211252890645587542683020998779170645211472080725866360762896744449"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.02844812003881199
+ },
+ {
+  "condition_id": "0x02e43e61d3d90d2b5e69c43b6d82d9ca7b008000000000000000000000000200",
+  "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting?",
+  "slug": "will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-april-2027-meeting",
+  "end": "2027-04-28T23:59:00Z",
+  "days": 142,
+  "mid": 0.46,
+  "rate_per_day": 60,
+  "max_spread": 4.5,
+  "min_size": 20,
+  "liquidity": 517.4388,
+  "vol24": 2419.143962,
+  "tokens": [
+   "1307897373634515459183716712271328747723125494563097412160470284966157091328",
+   "1307897373634515459183716712271328747723125494563097412160470284966157091329"
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "tick": 0.01,
+  "score": 0.1159557420123887
+ }
+]
