@@ -55,6 +55,10 @@ python3 scripts/replay_recorder.py ../data/exports
 
 The replay runs the current strategy and three challengers under a pessimistic and an optimistic fill model. Every PnL figure prints next to its fill count and the share of time it was quoting, so a profit can never hide an idle bot.
 
+## Live recording
+
+Recording runs on GitHub Actions, free, no keys: [record.yml](.github/workflows/record.yml). A new shift starts every 5 hours and records for 5h45m, so two recorders overlap at every hand-off and no minute goes uncovered. Each shift pushes its new rows every 15 minutes to the [`data` branch](../../tree/data) as gzip CSV. Current numbers: [STATUS.md](../../blob/data/STATUS.md). Runs: [Actions](../../actions/workflows/record.yml). Overlapping shifts both record, so dedupe when loading. Gaps are flagged in `meta/<shift>/gaps.csv.gz`, never filled in.
+
 ## Where this stands
 
 The recorder runs on a sandbox that pauses when nothing is using it, so about a third of wall time is missing. The gaps are flagged, not interpolated. Moving the recorder to a host that stays up is the next job. Rewards are excluded from the verdict, because at paper size they are small and the $1 daily payout floor forfeits most of them.
