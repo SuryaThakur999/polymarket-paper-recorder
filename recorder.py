@@ -103,7 +103,9 @@ async def ws_loop(con, assets):
                     else: reason = "shutdown"
                 finally: pt.cancel()
         except Exception as e:
-            reason = "error:%s" % type(e).__name__; log.warning("ws error %r", e)
+            if reason in ("?", "shutdown"): reason = "error:%s" % type(e).__name__
+            else: reason += "+" + type(e).__name__
+            log.warning("ws error %r (reason=%s, last_msg_age=%.1fs)", e, reason, (now_ms() - (last or now_ms())) / 1000)
         stats["ws_up"] = False
         closed = now_ms()
         if opened:
@@ -150,6 +152,12 @@ def rest_trades(_con, conds, since_s):
         except Exception as e: log.warning("rest trades %s: %r", c[:10], e)
     con.close(); stats["trades_rest"] += n
 
+async def lagmon():
+    while not stop.is_set():
+        t = time.monotonic(); await asyncio.sleep(1)
+        lag = time.monotonic() - t - 1
+        if lag > 3: log.warning("EVENT LOOP STALL %.1fs", lag)
+
 async def periodic(con, assets, conds):
     last_trades = int(time.time()) - 3600
     tick = 0
@@ -178,6 +186,6 @@ async def main():
     await loop.run_in_executor(None, rest_books, con, assets)
     await loop.run_in_executor(None, rest_trades, con, conds, int(time.time()) - 3600)
     write_ckpt(con)
-    await asyncio.gather(ws_loop(con, assets), periodic(con, assets, conds))
+    await asyncio.gather(ws_loop(con, assets), periodic(con, assets, conds), lagmon())
     con.execute("update sessions set end_ms=?,note='clean_stop' where run_id=?", (now_ms(), RUN_ID)); write_ckpt(con); log.info("clean stop")
 if __name__ == "__main__": asyncio.run(main())

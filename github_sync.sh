@@ -2,7 +2,7 @@
 # Push source + completed-day exports + small tables to the GitHub repo. Token read from vault file, never stored in git config.
 set -e
 R=/home/sandbox/pmrec-git; S=/home/sandbox/pmrec; A=$(ls -d $S/site/a-*/ | head -1)
-G=$(cat /home/sandbox/.vault/github-push-token-slopless-32cb16/password)
+G=$(cat /home/sandbox/.vault/github-token-polymarket-paper-recorder-43342e/password)
 HDR="Authorization: Basic $(printf 'x-access-token:%s' "$G" | base64 -w0)"
 cd $R
 [ -d .git ] || { echo "clone missing"; exit 1; }
