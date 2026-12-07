@@ -1,0 +1,1 @@
+Partial data from the earlier box recorder (11:10Z-12:35Z 7 Dec 2026, paused by the box at times). Same schema as schema.sql.
