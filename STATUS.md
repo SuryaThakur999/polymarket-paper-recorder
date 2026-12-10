@@ -1,19 +1,19 @@
 # Recorder status
 
-Shift `20261210T1735-48606084869`, updated 2026-12-10 18:06:06 UTC. Paper only, public data, no keys, no orders.
+Shift `20261210T1736-48606099410`, updated 2026-12-10 18:06:16 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 1,910 events, 560 book snapshots, 10 trades, 0 flagged gaps.
+This shift so far: 1,933 events, 560 book snapshots, 11 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
-| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 94 | 0 | 18:03:00 |
+| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 101 | 0 | 18:06:16 |
 | Will BLS12-381 be broken by June 30, 2027? | $20 | 13 | 8 | 18:00:51 |
-| Will Curve25519 be broken by December 31, 2027? | $20 | 149 | 0 | 18:05:37 |
+| Will Curve25519 be broken by December 31, 2027? | $20 | 148 | 0 | 18:05:37 |
 | Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 46 | 0 | 18:03:29 |
-| Will Karmine Corp win the LEC 2027 season? | $38 | 537 | 0 | 18:05:41 |
+| Will Karmine Corp win the LEC 2027 season? | $38 | 536 | 0 | 18:05:41 |
 | Anthropic announces its own chip before 2028? | $100 | 309 | 0 | 18:05:26 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 452 | 2 | 18:04:59 |
-| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 163 | 0 | 18:06:06 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 452 | 3 | 18:04:59 |
+| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 181 | 0 | 18:06:13 |
 | Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 147 | 0 | 18:05:26 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
