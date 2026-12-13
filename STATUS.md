@@ -1,14 +1,14 @@
 # Recorder status
 
-Shift `20261213T1108-49102060863`, updated 2026-12-13 13:54:15 UTC. Paper only, public data, no keys, no orders.
+Shift `20261213T1108-49102056335`, updated 2026-12-13 13:54:19 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 22,131 events, 3,012 book snapshots, 42 trades, 0 flagged gaps.
+This shift so far: 22,133 events, 3,012 book snapshots, 42 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
 | Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 1,521 | 0 | 13:54:14 |
 | Will BLS12-381 be broken by June 30, 2027? | $20 | 2,747 | 0 | 13:54:12 |
-| Will Curve25519 be broken by December 31, 2027? | $20 | 2,506 | 34 | 13:53:49 |
+| Will Curve25519 be broken by December 31, 2027? | $20 | 2,508 | 34 | 13:54:15 |
 | Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 110 | 0 | 13:41:53 |
 | Will Karmine Corp win the LEC 2027 season? | $38 | 4,673 | 2 | 13:54:13 |
 | Anthropic announces its own chip before 2028? | $100 | 1,761 | 6 | 13:53:57 |
