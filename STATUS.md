@@ -1,8 +1,8 @@
 # Recorder status
 
-Shift `20261213T1620-49133379706`, updated 2026-12-13 21:36:31 UTC. Paper only, public data, no keys, no orders.
+Shift `20261213T1620-49133373576`, updated 2026-12-13 21:36:35 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 38,479 events, 5,674 book snapshots, 26 trades, 0 flagged gaps.
+This shift so far: 38,469 events, 5,674 book snapshots, 26 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ This shift so far: 38,479 events, 5,674 book snapshots, 26 trades, 0 flagged gap
 | Anthropic announces its own chip before 2028? | $100 | 2,726 | 3 | 21:35:30 |
 | Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 5,710 | 0 | 21:36:05 |
 | Will Partido Popular (PP) win the La Rioja regional election? | $52 | 4,445 | 0 | 21:31:05 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 3,989 | 14 | 21:36:22 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 3,979 | 14 | 21:36:22 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
