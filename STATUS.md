@@ -1,8 +1,8 @@
 # Recorder status
 
-Shift `20261218T1554-50331695536`, updated 2026-12-18 16:54:41 UTC. Paper only, public data, no keys, no orders.
+Shift `20261218T1554-50331685778`, updated 2026-12-18 16:54:46 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 10,396 events, 1,110 book snapshots, 22 trades, 0 flagged gaps.
+This shift so far: 10,405 events, 1,110 book snapshots, 22 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ This shift so far: 10,396 events, 1,110 book snapshots, 22 trades, 0 flagged gap
 | Will Karmine Corp win the LEC 2027 season? | $38 | 465 | 0 | 16:54:01 |
 | Anthropic announces its own chip before 2028? | $100 | 679 | 0 | 16:54:29 |
 | Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 1,505 | 22 | 16:54:31 |
-| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 1,411 | 0 | 16:54:25 |
+| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 1,420 | 0 | 16:54:44 |
 | Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 1,133 | 0 | 16:54:25 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
