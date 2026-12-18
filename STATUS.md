@@ -1,12 +1,12 @@
 # Recorder status
 
-Shift `20261218T1554-50331695536`, updated 2026-12-18 18:09:56 UTC. Paper only, public data, no keys, no orders.
+Shift `20261218T1554-50331685778`, updated 2026-12-18 18:10:00 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 23,537 events, 2,464 book snapshots, 24 trades, 0 flagged gaps.
+This shift so far: 23,543 events, 2,464 book snapshots, 24 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
-| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 5,964 | 0 | 18:09:51 |
+| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 5,970 | 0 | 18:10:00 |
 | Will BLS12-381 be broken by June 30, 2027? | $20 | 2,737 | 0 | 18:09:55 |
 | Will Curve25519 be broken by December 31, 2027? | $20 | 2,184 | 0 | 18:09:47 |
 | Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 1,471 | 0 | 18:09:32 |
