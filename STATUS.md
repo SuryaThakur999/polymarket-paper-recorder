@@ -1,8 +1,8 @@
 # Recorder status
 
-Shift `20261219T1556-50507850686`, updated 2026-12-19 19:12:27 UTC. Paper only, public data, no keys, no orders.
+Shift `20261219T1556-50507845683`, updated 2026-12-19 19:12:30 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 43,412 events, 3,514 book snapshots, 4 trades, 0 flagged gaps.
+This shift so far: 43,421 events, 3,514 book snapshots, 4 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
@@ -13,8 +13,8 @@ This shift so far: 43,412 events, 3,514 book snapshots, 4 trades, 0 flagged gaps
 | Will Karmine Corp win the LEC 2027 season? | $38 | 1,398 | 0 | 19:12:17 |
 | Anthropic announces its own chip before 2028? | $100 | 3,645 | 0 | 19:12:15 |
 | Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 4,806 | 4 | 19:12:19 |
-| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 4,327 | 0 | 19:12:05 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 7,528 | 0 | 19:12:11 |
+| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 4,335 | 0 | 19:12:30 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 7,530 | 0 | 19:12:28 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
