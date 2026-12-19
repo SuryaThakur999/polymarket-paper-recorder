@@ -1,20 +1,20 @@
 # Recorder status
 
-Shift `20261219T1027-50476225600`, updated 2026-12-19 12:43:09 UTC. Paper only, public data, no keys, no orders.
+Shift `20261219T1027-50476229926`, updated 2026-12-19 12:43:22 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 28,776 events, 2,464 book snapshots, 16 trades, 0 flagged gaps.
+This shift so far: 28,823 events, 2,464 book snapshots, 16 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
-| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 4,529 | 2 | 12:43:08 |
-| Will BLS12-381 be broken by June 30, 2027? | $20 | 2,288 | 2 | 12:42:46 |
-| Will Curve25519 be broken by December 31, 2027? | $20 | 7,612 | 0 | 12:43:08 |
-| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 851 | 2 | 12:43:08 |
-| Will Karmine Corp win the LEC 2027 season? | $38 | 1,386 | 0 | 12:43:02 |
-| Anthropic announces its own chip before 2028? | $100 | 3,471 | 0 | 12:43:05 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 2,016 | 6 | 12:42:25 |
+| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 4,535 | 2 | 12:43:22 |
+| Will BLS12-381 be broken by June 30, 2027? | $20 | 2,287 | 2 | 12:42:46 |
+| Will Curve25519 be broken by December 31, 2027? | $20 | 7,644 | 0 | 12:43:22 |
+| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 881 | 2 | 12:43:22 |
+| Will Karmine Corp win the LEC 2027 season? | $38 | 1,388 | 0 | 12:43:13 |
+| Anthropic announces its own chip before 2028? | $100 | 3,461 | 0 | 12:43:22 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 2,013 | 6 | 12:43:22 |
 | Will Partido Popular (PP) win the La Rioja regional election? | $52 | 3,106 | 4 | 12:42:58 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 3,517 | 0 | 12:43:07 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 3,508 | 0 | 12:43:07 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
