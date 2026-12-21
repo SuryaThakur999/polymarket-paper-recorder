@@ -1,20 +1,20 @@
 # Recorder status
 
-Shift `20261221T0454-50731258565`, updated 2026-12-21 07:40:17 UTC. Paper only, public data, no keys, no orders.
+Shift `20261221T0543-50737278785`, updated 2026-12-21 07:43:49 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 47,405 events, 3,026 book snapshots, 71 trades, 0 flagged gaps.
+This shift so far: 34,307 events, 2,212 book snapshots, 69 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
-| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 9,128 | 2 | 07:40:07 |
-| Will BLS12-381 be broken by June 30, 2027? | $20 | 11,402 | 0 | 07:40:16 |
-| Will Curve25519 be broken by December 31, 2027? | $20 | 3,540 | 0 | 07:40:13 |
-| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 630 | 0 | 07:39:53 |
-| Will Karmine Corp win the LEC 2027 season? | $38 | 2,505 | 0 | 07:40:05 |
-| Anthropic announces its own chip before 2028? | $100 | 4,619 | 67 | 07:40:15 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 9,923 | 0 | 07:40:15 |
-| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 2,342 | 0 | 07:39:32 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 3,316 | 2 | 07:40:11 |
+| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 7,049 | 2 | 07:43:38 |
+| Will BLS12-381 be broken by June 30, 2027? | $20 | 8,045 | 0 | 07:43:49 |
+| Will Curve25519 be broken by December 31, 2027? | $20 | 3,050 | 0 | 07:43:42 |
+| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 448 | 0 | 07:43:47 |
+| Will Karmine Corp win the LEC 2027 season? | $38 | 1,899 | 0 | 07:43:31 |
+| Anthropic announces its own chip before 2028? | $100 | 3,613 | 66 | 07:43:36 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 7,169 | 0 | 07:43:45 |
+| Will Partido Popular (PP) win the La Rioja regional election? | $52 | 690 | 0 | 07:43:26 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 2,344 | 1 | 07:43:38 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
