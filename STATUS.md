@@ -1,8 +1,8 @@
 # Recorder status
 
-Shift `20261226T0510-51901158818`, updated 2026-12-26 07:11:51 UTC. Paper only, public data, no keys, no orders.
+Shift `20261226T0510-51901164344`, updated 2026-12-26 07:11:55 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 21,211 events, 2,178 book snapshots, 0 trades, 0 flagged gaps.
+This shift so far: 21,225 events, 2,178 book snapshots, 0 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
@@ -11,8 +11,8 @@ This shift so far: 21,211 events, 2,178 book snapshots, 0 trades, 0 flagged gaps
 | Will Curve25519 be broken by December 31, 2027? | $20 | 942 | 0 | 07:11:09 |
 | Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 832 | 0 | 07:11:02 |
 | Will Karmine Corp win the LEC 2027 season? | $38 | 2,968 | 0 | 07:11:43 |
-| Anthropic announces its own chip before 2028? | $100 | 7,396 | 0 | 07:11:50 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 3,013 | 0 | 07:11:39 |
+| Anthropic announces its own chip before 2028? | $100 | 7,409 | 0 | 07:11:52 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 3,014 | 0 | 07:11:54 |
 | Will Partido Popular (PP) win the La Rioja regional election? | $52 | 707 | 0 | 07:11:45 |
 | Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 1,969 | 0 | 07:11:30 |
 
