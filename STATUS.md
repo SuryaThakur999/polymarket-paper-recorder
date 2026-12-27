@@ -1,6 +1,6 @@
 # Recorder status
 
-Shift `20261226T2201-52015075550`, updated 2026-12-27 03:03:33 UTC. Paper only, public data, no keys, no orders.
+Shift `20261226T2201-52015081439`, updated 2026-12-27 03:03:36 UTC. Paper only, public data, no keys, no orders.
 
 This shift so far: 61,541 events, 5,416 book snapshots, 28 trades, 0 flagged gaps.
 
