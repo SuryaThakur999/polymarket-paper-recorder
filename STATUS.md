@@ -1,20 +1,20 @@
 # Recorder status
 
-Shift `20261230T1906-52819810650`, updated 2026-12-30 19:37:32 UTC. Paper only, public data, no keys, no orders.
+Shift `20261230T1907-52819802098`, updated 2026-12-30 19:37:40 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 7,742 events, 572 book snapshots, 20 trades, 0 flagged gaps.
+This shift so far: 7,738 events, 572 book snapshots, 20 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
-| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 243 | 0 | 19:37:18 |
+| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 241 | 0 | 19:37:40 |
 | Will BLS12-381 be broken by June 30, 2027? | $20 | 7 | 0 | 19:36:25 |
-| Will Curve25519 be broken by December 31, 2027? | $20 | 2,213 | 0 | 19:37:29 |
-| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 278 | 0 | 19:37:28 |
+| Will Curve25519 be broken by December 31, 2027? | $20 | 2,221 | 0 | 19:37:39 |
+| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 278 | 0 | 19:37:38 |
 | Will Karmine Corp win the LEC 2027 season? | $38 | 277 | 0 | 19:36:50 |
-| Anthropic announces its own chip before 2028? | $100 | 1,891 | 0 | 19:37:32 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 413 | 0 | 19:37:27 |
+| Anthropic announces its own chip before 2028? | $100 | 1,864 | 0 | 19:37:38 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 416 | 0 | 19:37:39 |
 | Will Partido Popular (PP) win the La Rioja regional election? | $52 | 205 | 0 | 19:37:24 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 2,217 | 20 | 19:37:32 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 2,229 | 20 | 19:37:39 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
