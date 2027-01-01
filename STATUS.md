@@ -1,20 +1,20 @@
 # Recorder status
 
-Shift `20270101T0722-53106303897`, updated 2027-01-01 12:23:38 UTC. Paper only, public data, no keys, no orders.
+Shift `20270101T0722-53106309445`, updated 2027-01-01 12:23:51 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 44,967 events, 5,466 book snapshots, 64 trades, 0 flagged gaps.
+This shift so far: 44,967 events, 5,448 book snapshots, 64 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
-| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 4,879 | 0 | 12:23:03 |
+| Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 4,873 | 0 | 12:23:40 |
 | Will BLS12-381 be broken by June 30, 2027? | $20 | 3,488 | 2 | 12:20:36 |
-| Will Curve25519 be broken by December 31, 2027? | $20 | 1,809 | 0 | 12:23:15 |
-| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 1,104 | 0 | 12:23:25 |
+| Will Curve25519 be broken by December 31, 2027? | $20 | 1,806 | 0 | 12:23:15 |
+| Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 1,102 | 0 | 12:23:25 |
 | Will Karmine Corp win the LEC 2027 season? | $38 | 2,386 | 0 | 12:23:23 |
-| Anthropic announces its own chip before 2028? | $100 | 14,915 | 7 | 12:23:37 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 6,109 | 17 | 12:23:27 |
+| Anthropic announces its own chip before 2028? | $100 | 14,923 | 7 | 12:23:49 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 6,108 | 17 | 12:23:46 |
 | Will Partido Popular (PP) win the La Rioja regional election? | $52 | 1,556 | 17 | 12:22:41 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 8,721 | 21 | 12:23:37 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 8,725 | 21 | 12:23:50 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
