@@ -1,20 +1,20 @@
 # Recorder status
 
-Shift `20270101T1327-53144937517`, updated 2027-01-01 17:13:27 UTC. Paper only, public data, no keys, no orders.
+Shift `20270101T1327-53144932673`, updated 2027-01-01 17:13:35 UTC. Paper only, public data, no keys, no orders.
 
-This shift so far: 36,861 events, 4,034 book snapshots, 2 trades, 0 flagged gaps.
+This shift so far: 36,870 events, 4,034 book snapshots, 2 trades, 0 flagged gaps.
 
 | Market | Reward/day | Events | Trades | Last event (UTC) |
 |---|---|---|---|---|
 | Will the NSA move up post-quantum deadlines by June 30, 2027? | $40 | 2,211 | 2 | 17:13:10 |
-| Will BLS12-381 be broken by June 30, 2027? | $20 | 2,072 | 0 | 17:12:53 |
+| Will BLS12-381 be broken by June 30, 2027? | $20 | 2,071 | 0 | 17:12:53 |
 | Will Curve25519 be broken by December 31, 2027? | $20 | 1,247 | 0 | 17:12:57 |
 | Will Dejan Šoškić be the next Serbian Minister of Finance? | $60 | 771 | 0 | 17:12:40 |
-| Will Karmine Corp win the LEC 2027 season? | $38 | 2,093 | 0 | 17:13:18 |
-| Anthropic announces its own chip before 2028? | $100 | 15,289 | 0 | 17:13:26 |
-| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 5,108 | 0 | 17:13:25 |
+| Will Karmine Corp win the LEC 2027 season? | $38 | 2,093 | 0 | 17:13:19 |
+| Anthropic announces its own chip before 2028? | $100 | 15,289 | 0 | 17:13:35 |
+| Will the Bank of England make no change to the Bank Rate at the April meeting? | $31 | 5,116 | 0 | 17:13:34 |
 | Will Partido Popular (PP) win the La Rioja regional election? | $52 | 515 | 0 | 17:12:58 |
-| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 7,555 | 0 | 17:13:24 |
+| Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting? | $60 | 7,558 | 0 | 17:13:33 |
 
 Runs: https://github.com/SuryaThakur999/polymarket-paper-recorder/actions/workflows/record.yml
 Gaps are flagged in meta/<shift>/gaps.csv.gz and never filled in. Overlapping shifts both record; dedupe when loading.
